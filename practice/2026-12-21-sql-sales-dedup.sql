@@ -1,4 +1,3 @@
--- Practice exercise prepared by Dot. Fictional sales data.
 -- SQL Server practice: September sales totals without counting duplicate imports.
 -- Sample data is made up. An OrderID can have several real lines, so dedupe
 -- by OrderID + LineNo, keeping the latest import of each line.
