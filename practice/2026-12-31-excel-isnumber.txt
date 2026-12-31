@@ -1,0 +1,2 @@
+=ISNUMBER(125)  → TRUE
+Try =ISNUMBER("125") → FALSE (number stored as text).
